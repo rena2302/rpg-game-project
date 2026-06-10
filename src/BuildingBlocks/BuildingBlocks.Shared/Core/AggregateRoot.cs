@@ -2,7 +2,7 @@ using BuildingBlocks.Shared.Abstractions;
 
 namespace BuildingBlocks.Shared.Core;
 
-public abstract class AggregateRoot : Entity, IAggregateRoot
+public abstract class AggregateRoot : Entity, IAggregateRoot, IHasDomainEvents
 {
     private readonly List<IDomainEvent> _domainEvents = new List<IDomainEvent>();
 
