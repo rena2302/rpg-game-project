@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="BuildingBlocks/BuildingBlocks.Contracts/BuildingBlocks.Contracts.csproj" />
+    <Project Path="BuildingBlocks/BuildingBlocks.Infrastructure/BuildingBlocks.Infrastructure.csproj" />
+    <Project Path="BuildingBlocks/BuildingBlocks.Shared/BuildingBlocks.Shared.csproj" />
+  </Folder>
+  <Project Path="RPG.Game.Presentation/RPG.Game.Presentation.csproj" />
+</Solution>
